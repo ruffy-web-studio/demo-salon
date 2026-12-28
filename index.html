@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glow Studio — Salon &amp; Beauty | Demo by Ruffy Web Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#fff5f7;color:#4a1f2e}
+a{color:#c0396b}header{text-align:center;padding:34px 20px 10px}
+header h1{font-size:46px;margin:0;letter-spacing:4px}header p{letter-spacing:3px;font-size:13px;color:#c0396b}
+nav{text-align:center;padding:12px;border-top:1px solid #f3d3de;border-bottom:1px solid #f3d3de}
+nav a{margin:0 16px;text-decoration:none;font-family:Arial,sans-serif;font-size:14px}
+.editorial{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:20px 5%}
+.editorial img{width:100%;height:480px;object-fit:cover;display:block}
+.editorial img:nth-child(2){height:560px;margin-top:-20px}
+.center{text-align:center;padding:30px 5%}.center h2{font-size:36px;margin:0}
+.menu{max-width:720px;margin:0 auto;padding:20px 5% 50px}
+.menu h2{text-align:center;font-size:32px}
+.row{display:flex;justify-content:space-between;border-bottom:1px dotted #c0396b;padding:16px 0}
+.row b{font-size:18px}.row span{font-family:Arial,sans-serif;color:#c0396b;font-size:14px;white-space:nowrap}
+.row p{margin:4px 0 0;color:#8a5a6b;font-size:14px}
+.bridal{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#4a1f2e;color:#fff}
+.bridal img{width:100%;height:100%;object-fit:cover;min-height:380px}
+.bridal div{padding:50px}.bridal h2{font-size:34px;color:#f9c5d5}
+.cal{max-width:720px;margin:0 auto;padding:40px 5%;text-align:center}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:20px 0}
+.days span{border:1px solid #f3d3de;padding:14px 4px;border-radius:10px;font-family:Arial,sans-serif;font-size:13px;background:#fff}
+.days span.hot{background:#c0396b;color:#fff}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:0 5% 50px}
+.ig img{width:100%;height:200px;object-fit:cover;display:block}
+footer{text-align:center;padding:30px;color:#8a5a6b;font-family:Arial,sans-serif;font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 20px;border-radius:40px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+@media(max-width:760px){.editorial{grid-template-columns:1fr}.editorial img,.editorial img:nth-child(2){height:380px;margin-top:0}.bridal{grid-template-columns:1fr}.ig{grid-template-columns:1fr 1fr}.days{grid-template-columns:repeat(4,1fr)}}
+</style></head><body>
+<header><h1>GLOW STUDIO</h1><p>SALON &amp; BEAUTY • FOR HER &amp; HIM</p></header>
+<nav><a href="#services">Services</a><a href="#bridal">Bridal</a><a href="#book">Book</a><a href="#gallery">Gallery</a></nav>
+<section class="editorial"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Hair"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Makeup"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Beauty"></section>
+<section class="center"><h2>Look Good. Feel Beautiful.<br>Leave Glowing.</h2><p>Hair, makeup, skin and mehndi — by trained stylists, in a calm and elegant studio.</p></section>
+<section class="menu" id="services"><h2>— Our Services —</h2>
+<div class="row"><div><b>Haircut &amp; Styling</b><p>Cut, blow-dry, colour and keratin.</p></div><span>On enquiry</span></div>
+<div class="row"><div><b>Bridal Makeup</b><p>Signature bridal look with hair and dupatta setting.</p></div><span>On enquiry</span></div>
+<div class="row"><div><b>Facials &amp; Skin Care</b><p>Hydra facial, whitening facial and clean-up.</p></div><span>On enquiry</span></div>
+<div class="row"><div><b>Mehndi</b><p>Bridal and party mehndi by expert artists.</p></div><span>On enquiry</span></div>
+<div class="row"><div><b>Manicure &amp; Pedicure</b><p>Classic and gel polish, hand and foot care.</p></div><span>On enquiry</span></div>
+<div class="row"><div><b>Party Makeup</b><p>Soft glam and party looks for every occasion.</p></div><span>On enquiry</span></div>
+</section>
+<section class="bridal" id="bridal"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Bridal"><div><p style="letter-spacing:3px;color:#f9c5d5">BRIDAL SHOWCASE</p><h2>Your Big Day,<br>Perfectly Styled.</h2><p>Complete bridal packages — makeup, hair, mehndi and styling — planned with you, weeks before the day.</p><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20book%20a%20bridal%20package%20at%20Glow%20Studio." style="display:inline-block;background:#f9c5d5;color:#4a1f2e;padding:13px 28px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold">Enquire About Bridal →</a></div></section>
+<section class="cal" id="book"><h2>Pick Your Day</h2><p>Choose a day and WhatsApp us to confirm your slot.</p><div class="days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span class="hot">Fri ✓</span><span>Sat</span><span>Sun</span></div><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Glow%20Studio." style="display:inline-block;background:#c0396b;color:#fff;padding:14px 30px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold">Book on WhatsApp</a><p style="font-size:14px;color:#8a5a6b">Open daily 11 AM – 9 PM • Walk-ins welcome</p></section>
+<section id="gallery"><h2 style="text-align:center">Follow Our Work</h2><div class="ig"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Work 1"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Work 2"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Work 3"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80" alt="Work 4"></div></section>
+<footer><p>Demo website designed by <strong>Ruffy Web Studio</strong> — WhatsApp <a href="https://wa.me/923053702871">+92 305 3702871</a> • Instagram <a href="https://www.instagram.com/ruffy_web_studio">@ruffy_web_studio</a></p><p>This is a demo design. Prices and bookings are confirmed on enquiry.</p></footer>
+<a class="wa" href="https://wa.me/923053702871?text=Hi%20Ruffy%20Web%20Studio%2C%20I%20liked%20this%20demo%20website.">💬 WhatsApp Us</a></body></html>
