@@ -1,47 +1,77 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Glow Studio — Salon &amp; Beauty | Demo by Ruffy Web Studio</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glow Studio — Salon &amp; Beauty, For Her &amp; Him | Demo Website</title>
+<meta name="description" content="Glow Studio — salon and beauty for her and him. Pick your service, explore styles, choose your day and book on WhatsApp. Prices are confirmed on enquiry.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#fff5f7;color:#4a1f2e}
-a{color:#c0396b}header{text-align:center;padding:34px 20px 10px}
-header h1{font-size:46px;margin:0;letter-spacing:4px}header p{letter-spacing:3px;font-size:13px;color:#c0396b}
-nav{text-align:center;padding:12px;border-top:1px solid #f3d3de;border-bottom:1px solid #f3d3de}
-nav a{margin:0 16px;text-decoration:none;font-family:Arial,sans-serif;font-size:14px}
-.editorial{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:20px 5%}
-.editorial img{width:100%;height:480px;object-fit:cover;display:block}
-.editorial img:nth-child(2){height:560px;margin-top:-20px}
-.center{text-align:center;padding:30px 5%}.center h2{font-size:36px;margin:0}
-.menu{max-width:720px;margin:0 auto;padding:20px 5% 50px}
-.menu h2{text-align:center;font-size:32px}
-.row{display:flex;justify-content:space-between;border-bottom:1px dotted #c0396b;padding:16px 0}
-.row b{font-size:18px}.row span{font-family:Arial,sans-serif;color:#c0396b;font-size:14px;white-space:nowrap}
-.row p{margin:4px 0 0;color:#8a5a6b;font-size:14px}
-.bridal{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#4a1f2e;color:#fff}
-.bridal img{width:100%;height:100%;object-fit:cover;min-height:380px}
-.bridal div{padding:50px}.bridal h2{font-size:34px;color:#f9c5d5}
-.cal{max-width:720px;margin:0 auto;padding:40px 5%;text-align:center}
-.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:20px 0}
-.days span{border:1px solid #f3d3de;padding:14px 4px;border-radius:10px;font-family:Arial,sans-serif;font-size:13px;background:#fff}
-.days span.hot{background:#c0396b;color:#fff}
-.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:0 5% 50px}
-.ig img{width:100%;height:200px;object-fit:cover;display:block}
-footer{text-align:center;padding:30px;color:#8a5a6b;font-family:Arial,sans-serif;font-size:14px}
-.wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 20px;border-radius:40px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;box-shadow:0 4px 16px rgba(0,0,0,.3)}
-@media(max-width:760px){.editorial{grid-template-columns:1fr}.editorial img,.editorial img:nth-child(2){height:380px;margin-top:0}.bridal{grid-template-columns:1fr}.ig{grid-template-columns:1fr 1fr}.days{grid-template-columns:repeat(4,1fr)}}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Jost,sans-serif;background:#fff7f8;color:#3d2229;line-height:1.6}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+header{text-align:center;padding:22px 5vw 10px}header .logo{font-family:"Cormorant Garamond",serif;font-size:2.6rem;font-weight:700;letter-spacing:.06em}
+header .logo span{color:#c2185b}nav{margin-top:8px}nav a{margin:0 12px;font-weight:600;letter-spacing:.08em;font-size:.88rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;padding:14px 20px;border-radius:999px;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.hero{text-align:center;padding:40px 5vw 20px;animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1{font-family:"Cormorant Garamond",serif;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.02}
+h1 em{color:#c2185b}h2{font-family:"Cormorant Garamond",serif;font-size:clamp(1.9rem,4vw,2.6rem);text-align:center}
+.strip{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:14px;margin:34px auto;max-width:1100px}
+.strip img{height:420px;width:100%;object-fit:cover;border-radius:20px;transition:.4s}.strip img:hover{transform:scale(1.02)}
+.strip img:nth-child(2){transform:translateY(26px)}
+section{padding:56px 5vw}.wrap{max-width:1100px;margin:auto}
+.lead{text-align:center;color:#7a4a57;max-width:620px;margin:10px auto 0}
+.btn{display:inline-block;background:#c2185b;color:#fff;padding:14px 28px;border-radius:999px;font-weight:700;margin-top:18px;transition:.3s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,24,91,.35)}
+.picker{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px;align-items:start}
+.svc-list button{display:flex;justify-content:space-between;width:100%;background:#fff;border:2px solid #f3d3dc;padding:16px 20px;border-radius:14px;margin-bottom:10px;cursor:pointer;font:inherit;font-weight:600;text-align:left;transition:.25s}
+.svc-list button.on{border-color:#c2185b;background:#fce4ec;transform:translateX(6px)}
+.svc-list button small{color:#a05a6d}
+.summary{background:#3d2229;color:#ffe3ec;border-radius:20px;padding:28px;position:sticky;top:90px}
+.summary h3{font-family:"Cormorant Garamond",serif;font-size:1.6rem}
+.summary .total{font-size:2rem;font-weight:700;color:#fff}
+.gfilters{text-align:center;margin:22px 0}.gfilters button{border:2px solid #c2185b;background:#fff;color:#c2185b;padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;margin:4px}.gfilters button.on{background:#c2185b;color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative}
+.gallery img{height:280px;width:100%;object-fit:cover;transition:.5s}.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;padding:34px 14px 12px;font-weight:600}
+.bridal{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:#3d2229;color:#ffe3ec;border-radius:26px;padding:40px}
+.bridal img{border-radius:20px;height:420px;width:100%;object-fit:cover}
+.bridal h2{color:#fff;text-align:left}
+.days{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:24px}
+.days button{width:74px;padding:16px 6px;border-radius:16px;border:2px solid #f3d3dc;background:#fff;cursor:pointer;font:inherit;font-weight:700;transition:.25s}
+.days button small{display:block;color:#a05a6d;font-weight:600}.days button.on{background:#c2185b;color:#fff;border-color:#c2185b}.days button.on small{color:#ffd9e5}
+.days button.off{opacity:.4;cursor:not-allowed}
+.bookbox{text-align:center;background:#fce4ec;border-radius:22px;padding:34px;margin-top:26px}
+footer{background:#3d2229;color:#d8a7b5;padding:36px 5vw;text-align:center}footer a{color:#fff;font-weight:700}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:700px){.picker,.bridal{grid-template-columns:1fr}.strip{grid-template-columns:1fr}.strip img{height:300px}.strip img:nth-child(2){transform:none}}
+.note{font-size:.85rem;color:#a05a6d;margin-top:10px}
 </style></head><body>
-<header><h1>GLOW STUDIO</h1><p>SALON &amp; BEAUTY • FOR HER &amp; HIM</p></header>
-<nav><a href="#services">Services</a><a href="#bridal">Bridal</a><a href="#book">Book</a><a href="#gallery">Gallery</a></nav>
-<section class="editorial"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Hair"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Makeup"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Beauty"></section>
-<section class="center"><h2>Look Good. Feel Beautiful.<br>Leave Glowing.</h2><p>Hair, makeup, skin and mehndi — by trained stylists, in a calm and elegant studio.</p></section>
-<section class="menu" id="services"><h2>— Our Services —</h2>
-<div class="row"><div><b>Haircut &amp; Styling</b><p>Cut, blow-dry, colour and keratin.</p></div><span>On enquiry</span></div>
-<div class="row"><div><b>Bridal Makeup</b><p>Signature bridal look with hair and dupatta setting.</p></div><span>On enquiry</span></div>
-<div class="row"><div><b>Facials &amp; Skin Care</b><p>Hydra facial, whitening facial and clean-up.</p></div><span>On enquiry</span></div>
-<div class="row"><div><b>Mehndi</b><p>Bridal and party mehndi by expert artists.</p></div><span>On enquiry</span></div>
-<div class="row"><div><b>Manicure &amp; Pedicure</b><p>Classic and gel polish, hand and foot care.</p></div><span>On enquiry</span></div>
-<div class="row"><div><b>Party Makeup</b><p>Soft glam and party looks for every occasion.</p></div><span>On enquiry</span></div>
-</section>
-<section class="bridal" id="bridal"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Bridal"><div><p style="letter-spacing:3px;color:#f9c5d5">BRIDAL SHOWCASE</p><h2>Your Big Day,<br>Perfectly Styled.</h2><p>Complete bridal packages — makeup, hair, mehndi and styling — planned with you, weeks before the day.</p><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20book%20a%20bridal%20package%20at%20Glow%20Studio." style="display:inline-block;background:#f9c5d5;color:#4a1f2e;padding:13px 28px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold">Enquire About Bridal →</a></div></section>
-<section class="cal" id="book"><h2>Pick Your Day</h2><p>Choose a day and WhatsApp us to confirm your slot.</p><div class="days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span class="hot">Fri ✓</span><span>Sat</span><span>Sun</span></div><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Glow%20Studio." style="display:inline-block;background:#c0396b;color:#fff;padding:14px 30px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold">Book on WhatsApp</a><p style="font-size:14px;color:#8a5a6b">Open daily 11 AM – 9 PM • Walk-ins welcome</p></section>
-<section id="gallery"><h2 style="text-align:center">Follow Our Work</h2><div class="ig"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Work 1"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Work 2"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Work 3"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80" alt="Work 4"></div></section>
-<footer><p>Demo website designed by <strong>Ruffy Web Studio</strong> — WhatsApp <a href="https://wa.me/923053702871">+92 305 3702871</a> • Instagram <a href="https://www.instagram.com/ruffy_web_studio">@ruffy_web_studio</a></p><p>This is a demo design. Prices and bookings are confirmed on enquiry.</p></footer>
-<a class="wa" href="https://wa.me/923053702871?text=Hi%20Ruffy%20Web%20Studio%2C%20I%20liked%20this%20demo%20website.">💬 WhatsApp Us</a></body></html>
+<a class="wa" href="https://wa.me/923053702871?text=Hello%20Glow%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment.">💬 WhatsApp</a>
+<header><div class="logo">Glow <span>Studio</span></div><p style="letter-spacing:.3em;font-size:.78rem;color:#a05a6d">SALON &amp; BEAUTY • FOR HER &amp; HIM</p><nav><a href="#services">Services</a><a href="#styles">Styles</a><a href="#bridal">Bridal</a><a href="#book">Book</a></nav></header>
+<section class="hero"><p style="letter-spacing:.28em;font-weight:700;color:#c2185b">WALK IN • GLOW OUT</p><h1>Leave looking<br><em>like yourself,</em><br>only brighter.</h1><p class="lead">Hair, skin, nails and bridal — done slowly, done properly, by people who listen first. Pick your services below and see your glow plan build itself.</p><a class="btn" href="#services">Pick Your Services →</a><p class="note">Prices are confirmed on enquiry.</p>
+<div class="strip"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Salon interior"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Hair and beauty portrait"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80" alt="Pink salon chairs"></div></section>
+<section id="services" class="wrap reveal"><h2>Build your glow plan</h2><p class="lead">Tap services to add them — your plan, total time and booking link update live.</p>
+<div class="picker"><div class="svc-list">
+<button onclick="toggleSvc(this,'Haircut & Styling',60)"><span>Haircut &amp; Styling</span><small>60 min</small></button>
+<button onclick="toggleSvc(this,'Hair Colour',120)"><span>Hair Colour</span><small>120 min</small></button>
+<button onclick="toggleSvc(this,'Facial & Skin Glow',75)"><span>Facial &amp; Skin Glow</span><small>75 min</small></button>
+<button onclick="toggleSvc(this,'Makeup — Party Look',90)"><span>Makeup — Party Look</span><small>90 min</small></button>
+<button onclick="toggleSvc(this,'Manicure & Pedicure',60)"><span>Manicure &amp; Pedicure</span><small>60 min</small></button>
+<button onclick="toggleSvc(this,'Bridal Trial',150)"><span>Bridal Trial</span><small>150 min</small></button>
+</div><div class="summary"><h3>Your glow plan</h3><p id="planList" style="margin:12px 0;color:#ffd9e5">Nothing picked yet — tap a service on the left.</p><p>Total time</p><p class="total" id="planTime">0 min</p><p class="note" style="color:#d8a7b5">Prices are confirmed on enquiry on WhatsApp.</p><a class="btn" style="background:#fff;color:#c2185b" href="https://wa.me/923053702871?text=Hello%20Glow%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment.">Book This Plan →</a></div></div></section>
+<section id="styles" class="wrap reveal"><h2>Styles we love</h2><p class="lead">Filter by what you are in the mood for.</p><div class="gfilters"><button class="on" onclick="gfilter('all',this)">All Styles</button><button onclick="gfilter('hair',this)">Hair</button><button onclick="gfilter('makeup',this)">Makeup</button><button onclick="gfilter('nails',this)">Nails</button></div>
+<div class="gallery" id="gallery">
+<figure data-c="hair"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Hair styling"><figcaption>Hair Styling</figcaption></figure>
+<figure data-c="makeup"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Makeup application"><figcaption>Makeup Application</figcaption></figure>
+<figure data-c="makeup"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Makeup brushes and beauty"><figcaption>Beauty Details</figcaption></figure>
+<figure data-c="nails"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Manicure and nails"><figcaption>Manicure &amp; Nails</figcaption></figure>
+</div></section>
+<section class="wrap reveal" id="bridal"><div class="bridal"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Bride and groom with bouquet"><div><p style="letter-spacing:.25em;font-weight:700;color:#f8bbd0">BRIDAL SHOWCASE</p><h2>Your day. Your glow.</h2><p style="color:#ffd9e5;margin-top:10px">Bridal makeup, hair and draping — with a full trial before the big day, so there are no surprises. Bring your outfit; we will build the look around it.</p><ul style="margin:14px 0 0 18px;color:#ffe3ec"><li>Bridal trial before the wedding</li><li>Hair, makeup and draping in one place</li><li>Mehndi and party makeup for the family</li></ul><a class="btn" href="https://wa.me/923053702871?text=Hello%20Glow%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20bridal%20packages.">Enquire About Bridal →</a></div></div></section>
+<section id="book" class="wrap reveal"><h2>Pick your day</h2><p class="lead">Friday is our busiest day — book early. Tap a day, then confirm on WhatsApp.</p>
+<div class="days"><button onclick="pickDay(this,'Monday')"><small>MON</small>12</button><button onclick="pickDay(this,'Tuesday')"><small>TUE</small>13</button><button onclick="pickDay(this,'Wednesday')"><small>WED</small>14</button><button onclick="pickDay(this,'Thursday')"><small>THU</small>15</button><button class="off" title="Fully booked"><small>FRI</small>16 ✕</button><button onclick="pickDay(this,'Saturday')"><small>SAT</small>17</button><button onclick="pickDay(this,'Sunday')"><small>SUN</small>18</button></div>
+<div class="bookbox"><b id="dayOut">No day picked yet.</b><br><span style="color:#7a4a57">Open daily 11 AM – 9 PM • WhatsApp +92 305 3702871 • Instagram @ruffy_web_studio</span><br><a class="btn" href="https://wa.me/923053702871?text=Hello%20Glow%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment.">Confirm Booking on WhatsApp →</a></div></section>
+<footer><b style="color:#fff">Glow Studio</b> — Demo website by <a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Ruffy Web Studio</a><br>Demo website for illustration. Prices are confirmed on enquiry. • WhatsApp +92 305 3702871 • Instagram @ruffy_web_studio</footer>
+<script>
+let plan=[],mins=0;
+function toggleSvc(btn,name,m){btn.classList.toggle('on');if(btn.classList.contains('on')){plan.push(name);mins+=m;}else{plan=plan.filter(x=>x!==name);mins-=m;}document.getElementById('planList').textContent=plan.length?plan.join(' • '):'Nothing picked yet — tap a service on the left.';document.getElementById('planTime').textContent=mins+' min';}
+function gfilter(c,b){document.querySelectorAll('.gfilters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('#gallery figure').forEach(f=>f.style.display=(c==='all'||f.dataset.c===c)?'':'none');}
+function pickDay(b,d){if(b.classList.contains('off'))return;document.querySelectorAll('.days button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('dayOut').textContent='You picked '+d+' — message us on WhatsApp to confirm your time.';}
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
